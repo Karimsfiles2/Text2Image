@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text2Image Lab</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="wrap">
+<header><div class="eyebrow">MACHINE LEARNING · COURSE PROJECT</div><h1>Text2Image <span>Lab</span></h1>
+<p>Генерация изображений по текстовому описанию</p></header>
+<section class="panel">
+<label for="prompt">Текстовое описание</label>
+<textarea id="prompt" rows="4" maxlength="1000" placeholder="Например: уютный деревянный дом у горного озера на рассвете, кинематографичный свет..."></textarea>
+<div class="grid">
+<div><label for="width">Ширина изображения</label><select id="width"><option>512</option><option selected>768</option><option>1024</option></select></div>
+<div><label for="height">Высота изображения</label><select id="height"><option>512</option><option selected>768</option><option>1024</option></select></div>
+</div>
+<button id="generate">Сгенерировать изображение</button><p class="hint" id="status">Используется публичный API GrexLabs. Регистрация и API-ключ не требуются; действуют ограничения по IP.</p>
+</section>
+<section class="result panel"><div><h2>Результат</h2><p id="meta" class="hint">Здесь появится созданное изображение.</p></div>
+<img id="result" alt="Сгенерированное изображение" hidden></section>
+<section class="panel"><div class="history-head"><h2>История генераций</h2><button class="secondary" id="refresh">Обновить</button></div><div id="history" class="history"></div></section>
+<footer>Text2Image Lab · Учебный прототип. Генерация выполняется через внешний публичный API; запросы и изображения сохраняются локально.</footer>
+</main><script src="/static/app.js"></script></body></html>
